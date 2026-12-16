@@ -1,0 +1,8 @@
+{
+  "name": "turkiya-store",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "mkdir -p build && cp index.html manifest.json sw.js turkey_store_icon_512.png build/"
+  }
+}
