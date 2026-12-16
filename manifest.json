@@ -1,0 +1,19 @@
+{
+  "name": "تركيا ستور | Turkiya Store",
+  "short_name": "تركيا ستور",
+  "description": "عالم الأناقة التركية.. جديد وبالة أوروبية في اليمن",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#141414",
+  "theme_color": "#141414",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "./turkey_store_icon_512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
