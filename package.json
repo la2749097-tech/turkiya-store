@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "mkdir -p build && cp index.html manifest.json sw.js turkey_store_icon_512.png build/"
+    "build": "mkdir -p build && cp index.html smart-advisor.js manifest.json sw.js turkey_store_icon_512.png build/"
   }
 }
+
